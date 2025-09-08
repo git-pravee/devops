@@ -1,0 +1,38 @@
+Day 1
+A hypervisor is software that lets one physical computer run multiple operating systems by creating virtual machines. 
+It manages the hardware and divides resources like CPU, RAM, and storage between those virtual machines. 
+There are two types: Type 1 runs directly on hardware (used in servers), and Type 2 runs on top of an existing OS (used on desktops/laptops). 
+On my PC, I have installed WSL (Windows Subsystem for Linux), which allows me to use Linux inside Windows. 
+I am also learning to use Git so I can create and manage text files like this one, and write notes that I can understand later.
+
+
+Day 2 --> 7/9/2025
+hi today i learn about file system. this file system is root directory.
+first i downloaded and install the wsl and ubuntu in my system.
+then i entered command wsl then my linux started. (windows subsystem linux)
+now checked where i am in my directory so i entered command pwd they system show me /home/pravee
+but when i change directory cd / this is root directory
+now i am in root directory now but cd ~ to i entered into again in /home/pravee
+cd .. this is bakward into before file
+cd /home/pravee/   absolute path
+cd home/pravee/ relative path
+whoami to name of public directory
+hostname to username
+uname to user name
+cal to calendaer
+clear to all content in the terminal erase
+df 
+du
+top is like task manager
+echo it is printing method in ternminal
+touch to create file
+mkdir to create folder
+cp source destination --> cp box.txt /home/pravee/window/
+mv move file to another file
+rm remove file is this command only delete a file
+rm -r to delete a folder but this is persmisson to delete file
+rm -rf to forcefully delete any content and it's risky . it can be delete linuz os also
+sort 
+vi text editor  .. 
+file to save and exit esc shift+: wq
+cat to show content in the file
